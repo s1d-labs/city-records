@@ -1,0 +1,102 @@
+city	type_id	query
+bengaluru	P1	"revised master plan" (bengaluru OR bangalore) "bangalore development authority"
+bengaluru	P2	"building bye-laws" (bbmp OR "bruhat bengaluru")
+bengaluru	P2	"zoning regulations" "revised master plan" bangalore
+bengaluru	P3	"change of land use" "bangalore development authority"
+bengaluru	S1	"cadre and recruitment" "bruhat bengaluru mahanagara palike"
+bengaluru	S2	"sanctioned posts" "bruhat bengaluru mahanagara palike"
+bengaluru	S3	"transfer" "bruhat bengaluru mahanagara palike" order
+bengaluru	F1	"budget" "bruhat bengaluru mahanagara palike" "budget estimates"
+bengaluru	F2	"annual accounts" "bruhat bengaluru mahanagara palike"
+bengaluru	F3	"bruhat bengaluru mahanagara palike" "audit" "comptroller and auditor general"
+bengaluru	F4	"property tax" "bruhat bengaluru mahanagara palike" rules
+bengaluru	F5	"state finance commission" karnataka "urban local bodies"
+bengaluru	G1	"bruhat bengaluru mahanagara palike act, 2020"
+bengaluru	G1	"greater bengaluru governance act"
+bengaluru	G2	"ward committee" "bruhat bengaluru mahanagara palike"
+bengaluru	G3	"delegation" "bruhat bengaluru mahanagara palike" commissioner powers
+bengaluru	G4	"council" "bruhat bengaluru mahanagara palike" resolution
+bengaluru	G5	"delimitation" wards "bruhat bengaluru mahanagara palike"
+delhi	P1	"master plan for delhi" 2041
+delhi	P2	"unified building bye laws" delhi 2016
+delhi	P3	"change of land use" "master plan for delhi"
+delhi	S1	"recruitment regulations" "municipal corporation of delhi"
+delhi	S2	"sanctioned strength" "municipal corporation of delhi"
+delhi	S3	"transfer" "municipal corporation of delhi" "office order"
+delhi	F1	"budget estimates" "municipal corporation of delhi"
+delhi	F2	"annual accounts" "municipal corporation of delhi"
+delhi	F3	"audit" "municipal corporation of delhi" "comptroller and auditor general"
+delhi	F4	"unit area value" "municipal corporation of delhi"
+delhi	F5	"delhi finance commission" municipal
+delhi	G1	"delhi municipal corporation act, 1957"
+delhi	G2	"ward committee" "municipal corporation of delhi"
+delhi	G3	"delegation of powers" "municipal corporation of delhi"
+delhi	G4	"resolution" "municipal corporation of delhi" "standing committee"
+delhi	G5	"delimitation" wards "municipal corporation of delhi"
+chennai	P1	"second master plan" chennai "metropolitan area"
+chennai	P2	"development regulations" chennai "building rules"
+chennai	P2	"tamil nadu combined development and building rules"
+chennai	P3	"change of land use" cmda
+chennai	S1	"recruitment" rules "greater chennai corporation"
+chennai	S2	"sanctioned posts" "greater chennai corporation"
+chennai	S3	"transfer" "greater chennai corporation" order
+chennai	F1	"budget" "greater chennai corporation" estimates
+chennai	F2	"annual accounts" "greater chennai corporation"
+chennai	F3	"audit" "greater chennai corporation" "comptroller and auditor general"
+chennai	F4	"property tax" "greater chennai corporation" revision
+chennai	F5	"state finance commission" "tamil nadu" "urban local bodies"
+chennai	G1	"chennai city municipal corporation act"
+chennai	G1	"tamil nadu urban local bodies act, 1998"
+chennai	G2	"ward committee" chennai corporation
+chennai	G2	"area sabha" chennai
+chennai	G3	"delegation" "greater chennai corporation" powers
+chennai	G4	"council resolution" "greater chennai corporation"
+chennai	G5	"delimitation" wards "greater chennai corporation"
+pune	P1	"development plan" pune "municipal corporation" 2017
+pune	P2	"unified development control and promotion regulations"
+pune	P3	"change of user" OR "modification" "development plan" pune "section 37"
+pune	S1	"recruitment rules" "pune municipal corporation"
+pune	S2	"sanctioned posts" "pune municipal corporation"
+pune	S3	"transfer" "pune municipal corporation" order
+pune	F1	"budget" "pune municipal corporation" estimates
+pune	F2	"annual accounts" "pune municipal corporation"
+pune	F3	"audit" "pune municipal corporation" "comptroller and auditor general"
+pune	F4	"property tax" "pune municipal corporation"
+pune	F5	"state finance commission" maharashtra "urban local bodies"
+pune	G1	"maharashtra municipal corporations act"
+pune	G2	"ward committee" "pune municipal corporation"
+pune	G3	"delegation" "pune municipal corporation" powers
+pune	G4	"general body" OR "standing committee" "pune municipal corporation" resolution
+pune	G5	"delimitation" OR "prabhag" "pune municipal corporation" wards
+chandigarh	P1	"chandigarh master plan" 2031
+chandigarh	P2	"chandigarh building rules"
+chandigarh	P3	"change of land use" chandigarh
+chandigarh	S1	"recruitment rules" "municipal corporation chandigarh"
+chandigarh	S2	"sanctioned posts" "municipal corporation chandigarh"
+chandigarh	S3	"transfer" "municipal corporation chandigarh" order
+chandigarh	F1	"budget" "municipal corporation chandigarh" estimates
+chandigarh	F2	"annual accounts" "municipal corporation chandigarh"
+chandigarh	F3	"audit" "municipal corporation chandigarh"
+chandigarh	F4	"property tax" "municipal corporation chandigarh"
+chandigarh	F5	"finance commission" chandigarh "municipal corporation"
+chandigarh	G1	"punjab municipal corporation law (extension to chandigarh) act"
+chandigarh	G2	"ward committee" chandigarh
+chandigarh	G3	"delegation" "municipal corporation chandigarh" powers
+chandigarh	G4	"resolution" "municipal corporation chandigarh" "house"
+chandigarh	G5	"delimitation" wards "municipal corporation chandigarh"
+thiruvananthapuram	P1	"master plan" thiruvananthapuram
+thiruvananthapuram	P2	"kerala municipality building rules"
+thiruvananthapuram	P3	"change of land use" OR "conversion" thiruvananthapuram "master plan"
+thiruvananthapuram	S1	"special rules" "municipal common service"
+thiruvananthapuram	S2	"sanctioned posts" "thiruvananthapuram corporation"
+thiruvananthapuram	S3	"transfer" "local self government" "municipal common service"
+thiruvananthapuram	F1	"budget" "thiruvananthapuram corporation"
+thiruvananthapuram	F2	"annual accounts" OR "annual financial statement" "thiruvananthapuram corporation"
+thiruvananthapuram	F3	"audit report" "thiruvananthapuram corporation"
+thiruvananthapuram	F4	"property tax" "kerala municipality" rules
+thiruvananthapuram	F5	"state finance commission" kerala "local governments"
+thiruvananthapuram	G1	"kerala municipality act, 1994"
+thiruvananthapuram	G2	"ward sabha" OR "ward committee" "kerala municipality"
+thiruvananthapuram	G3	"delegation" "kerala municipality" secretary powers
+thiruvananthapuram	G4	"council" "thiruvananthapuram corporation" resolution
+thiruvananthapuram	G5	"delimitation" wards thiruvananthapuram corporation

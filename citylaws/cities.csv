@@ -1,0 +1,83 @@
+city,level,source,name,city_query
+bengaluru,city,archive,bbmp.gov.in,
+bengaluru,city,archive,bbmptax.karnataka.gov.in,
+bengaluru,city,archive,bbmpenyaya.karnataka.gov.in,
+bengaluru,city,archive,bda.gov.in,
+bengaluru,city,archive,bdakarnataka.in,
+bengaluru,city,archive,bwssb.karnataka.gov.in,
+bengaluru,city,archive,owc.bwssb.gov.in,
+bengaluru,city,archive,admin.owc.bwssb.gov.in,
+bengaluru,city,archive,cms.bwssb.gov.in,
+bengaluru,city,archive,bmrda.karnataka.gov.in,
+bengaluru,city,archive,bengaluru.jdtcp.gov.in,
+bengaluru,city,archive,www.bengaluru.jdtcp.gov.in,
+bengaluru,state,archive,dpal.karnataka.gov.in,bengaluru OR bangalore OR bbmp OR mahanagara
+bengaluru,state,archive,erajyapatra.karnataka.gov.in,bengaluru OR bangalore OR bbmp OR mahanagara
+bengaluru,state,archive,finance.karnataka.gov.in,bengaluru OR bangalore OR bbmp OR mahanagara
+bengaluru,state,archive,planning.karnataka.gov.in,bengaluru OR bangalore OR bbmp OR mahanagara
+delhi,city,archive,mcdonline.nic.in,
+delhi,city,archive,eodb.mcd.gov.in,
+delhi,city,archive,swm.mcd.gov.in,
+delhi,city,archive,awas.mcd.gov.in,
+delhi,city,archive,ndmc.gov.in,
+delhi,city,archive,www.ndmc.gov.in,
+delhi,city,archive,smartcity.ndmc.gov.in,
+delhi,city,archive,dda.gov.in,
+delhi,state,archive,delhi.gov.in,delhi OR mcd OR ndmc
+delhi,state,archive,udd.delhi.gov.in,delhi OR mcd OR ndmc
+delhi,state,archive,delhiplanning.delhi.gov.in,delhi OR mcd OR ndmc
+delhi,state,archive,finance.delhi.gov.in,delhi OR mcd OR ndmc
+delhi,state,archive,sec.delhi.gov.in,delhi OR mcd OR ndmc
+delhi,state,archive,egazette.gov.in,"""municipal corporation of delhi"" OR ""delhi development"" OR ""master plan for delhi"" OR ""new delhi municipal"""
+chennai,city,archive,chennaicorporation.gov.in,
+chennai,city,archive,www.chennaicorporation.gov.in,
+chennai,city,archive,www.cmdachennai.gov.in,
+chennai,city,archive,reglayoutcmda.tn.gov.in,
+chennai,city,archive,cmwssb.tn.gov.in,
+chennai,state,archive,www.tn.gov.in,chennai OR madras OR cmda
+chennai,state,archive,www.tnurbantree.tn.gov.in,chennai OR madras OR cmda
+chennai,state,archive,tnurbanepay.tn.gov.in,chennai OR madras OR cmda
+pune,city,archive,pmc.gov.in,
+pune,city,archive,www.pmc.gov.in,
+pune,city,archive,www.pcmcindia.gov.in,
+pune,city,archive,bldp.pcmcindia.gov.in,
+pune,city,archive,www.pmrda.gov.in,
+pune,state,archive,urban.maharashtra.gov.in,pune OR pimpri OR pmrda
+pune,state,archive,gr.maharashtra.gov.in,pune OR pimpri OR pmrda
+pune,state,archive,maharashtra.gov.in,pune OR pimpri OR pmrda
+pune,state,archive,dtp.maharashtra.gov.in,pune OR pimpri OR pmrda
+chandigarh,city,archive,mcchandigarh.gov.in,
+chandigarh,city,archive,eawas.mcchandigarh.gov.in,
+chandigarh,city,archive,urbanplanning.chd.gov.in,
+chandigarh,city,archive,estateoffice.chd.gov.in,
+chandigarh,state,archive,chandigarh.gov.in,chandigarh
+chandigarh,state,archive,www.chandigarh.gov.in,chandigarh
+chandigarh,state,archive,egazette.chd.gov.in,chandigarh
+delhi,city,scrape_hub,delhi-sites-mcd,
+delhi,city,scrape_hub,delhi-sites-ndmc,
+delhi,state,scrape_hub,delhi-sites-udd,
+delhi,state,scrape_hub,delhi-sites-finance,
+delhi,state,scrape_hub,delhi-sites-delhi,
+delhi,state,scrape_hub,delhi-sites-sec,
+chennai,city,scrape_hub,city-sites-chn-gcc,
+chennai,city,scrape_hub,city-sites-chn-cmda,
+chennai,city,scrape_hub,city-sites-chn-water,
+pune,city,scrape_hub,city-sites-pun-pmc,
+pune,city,scrape_hub,city-sites-pun-pcmc,
+pune,city,scrape_hub,city-sites-pun-pmrda,
+chandigarh,city,scrape_hub,city-sites-chd-mc,
+chandigarh,city,scrape_hub,city-sites-chd-engineering,
+chandigarh,state,scrape_hub,city-sites-chd-admin,
+chandigarh,state,scrape_hub,city-sites-chd-housing,
+delhi,state,egazette,land-acquisition-egazette,municipal corporation of delhi|delhi municipal corporation|new delhi municipal|delhi development|master plan for delhi|zonal development plan|national capital territory of delhi
+chandigarh,state,egazette,land-acquisition-egazette,chandigarh
+thiruvananthapuram,city,archive,tmc.lsgkerala.gov.in,
+thiruvananthapuram,state,archive,lsgkerala.gov.in,thiruvananthapuram OR trivandrum
+thiruvananthapuram,state,archive,lsgd.kerala.gov.in,thiruvananthapuram OR trivandrum
+thiruvananthapuram,state,archive,delimitation.lsgkerala.gov.in,thiruvananthapuram OR trivandrum
+thiruvananthapuram,state,archive,celsgd.kerala.gov.in,thiruvananthapuram OR trivandrum
+thiruvananthapuram,state,archive,spb.kerala.gov.in,thiruvananthapuram OR trivandrum
+thiruvananthapuram,state,archive,finance.kerala.gov.in,thiruvananthapuram OR trivandrum
+thiruvananthapuram,state,archive,www.sec.kerala.gov.in,thiruvananthapuram OR trivandrum
+thiruvananthapuram,state,archive,niyamasabha.nic.in,thiruvananthapuram OR trivandrum
+thiruvananthapuram,state,archive,www.niyamasabha.nic.in,thiruvananthapuram OR trivandrum
