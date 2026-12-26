@@ -4,3 +4,6 @@ __pycache__/
 .pytest_cache/
 .venv/
 .DS_Store
+myward/out/
+myward/data/
+citylaws/out/
